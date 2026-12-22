@@ -57,7 +57,7 @@ _GE_a330xAmbDebug()     // cabin ambience and power gates (hybrid bank)
 
 ## Installation
 
-1. Install a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
+1. Install a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/).
 2. Create a new userscript and paste in the contents of the GEMOD script (or open the raw script file in the repository and let your userscript manager install it).
 3. Save, then load or refresh GeoFS.
 
