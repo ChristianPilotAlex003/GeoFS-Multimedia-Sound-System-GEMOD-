@@ -40,7 +40,7 @@ Banks are matched by GeoFS aircraft ID, so only the aircraft listed in the scrip
 
 ### A330-200 (ID 6098) and the A330 Expansion Add-on
 
-Version 1.5-A330X adds two banks for the A330-200 (ID `6098`) that use GE CF6 engine sounds:
+Version 1.5 adds two banks for the A330-200 (ID `6098`) that use GE CF6 engine sounds:
 
 - **Standalone** - used when the A330 Expansion Add-on is **not** running. It behaves like the regular GEMOD A330, with the CF6 engine layers, the takeoff config warning, GPWS callouts and spatial audio, and Premium Economy and Business Class cabin cameras treated as wing/engine views.
 - **Hybrid (with the A330 Expansion Add-on)** - used when GEMOD detects the Expansion (Full or Standard edition). GEMOD follows the Expansion's engine, battery and cabin-power state for start-up and shutdown, and the add-on's own flight procedures drive the sound.
