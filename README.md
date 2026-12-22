@@ -2,7 +2,7 @@
 
 An FMOD-style userscript that replaces GeoFS's built-in aircraft audio with layered, per-aircraft sound banks, plus ambience, cabin audio, GPWS callouts, ATC static and more.
 
-**Current version:** `1.5-A330X`
+**Current version:** `1.5`
 
 ---
 
